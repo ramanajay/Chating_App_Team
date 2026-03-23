@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281140975660",
+    "project_id": "chapapp-5580e",
+    "storage_bucket": "chapapp-5580e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281140975660:android:9406e0a0db4d404ec8d989",
+        "android_client_info": {
+          "package_name": "com.example.chatting_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPMS_LtPdz1TUKToJ_PJ9RRcJ6wdaJTx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
